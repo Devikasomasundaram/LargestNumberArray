@@ -2,7 +2,7 @@
 public class LargestNumber {
     public static void main(String[] args) {
 
-        int[] arr = {10, 4, 5, 100, 15};
+        int[] arr = {10, 4, 5, 10, 15};
 
         int largest = arr[0];
 
